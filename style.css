@@ -1,0 +1,91 @@
+/* Multi-page portfolio styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: #f5f5f5;
+}
+
+.page-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Main Navigation */
+.main-nav {
+  background: #1a1a2e;
+  padding: 15px 30px;
+  display: flex;
+  gap: 30px;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.main-nav a:hover {
+  color: #00d4ff;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  padding: 15px 30px;
+  background: #e0e0e0;
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  color: #666;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb span {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Page Content */
+.page {
+  background: white;
+  margin: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.page main {
+  padding: 30px;
+}
+
+.page h1 {
+  margin-bottom: 20px;
+  color: #1a1a2e;
+}
+
+.project {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.project h2 {
+  margin-bottom: 10px;
+}
+
+/* External link styles */
+a[target="_blank"] {
+  color: #4517B4;
+}

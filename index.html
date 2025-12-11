@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Page Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Exercise 3: Multi-Page Portfolio Structure
+     Simulate a multi-page site with sections -->
+
+<div class="page-wrapper">
+  <!-- Main Navigation -->
+  <nav class="main-nav">
+    <!-- Add navigation links here -->  
+     <a href="#home-page">Home</a>
+    <a href="#projects-page">Projects</a>
+    <a href="#contact-page">Contact</a>
+  </nav>
+
+  <!-- Page: Home -->
+  <div class="page" id="home-page">
+    <div class="breadcrumb">
+      <!-- Breadcrumb: Home -->
+      Home
+    </div>
+    <main>
+      <h1>Welcome to My Portfolio</h1>
+      <p>I'm a web developer passionate about creating amazing experiences.</p>
+    </main>
+  </div>
+
+  <!-- Page: Projects -->
+  <div class="page" id="projects-page">
+    <div class="breadcrumb">
+      <!-- Breadcrumb: Home / Projects -->
+      Home / Projects
+    </div>
+    <main>
+      <h1>My Projects</h1>
+      <div class="project">
+        <h2>Project 1</h2>
+        <p>An amazing project.</p>
+        <!-- Add external link to GitHub with proper attributes -->
+         <a href="https://github.com" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+      </div>
+    </main>
+  </div>
+
+  <!-- Page: Contact -->
+  <div class="page" id="contact-page">
+    <div class="breadcrumb">
+      <!-- Breadcrumb: Home / Contact -->
+      Home / Contact
+    </div>
+    <main>
+      <h1>Contact Me</h1>
+      <p>Get in touch!</p>
+    </main>
+  </div>
+</div>
+</body>
+</html>
